@@ -1,0 +1,20 @@
+# --- Fichiers de données (Exclusions demandées) ---
+*.xlsx
+*.xls
+*.csv
+
+# --- Environnements virtuels et caches Python ---
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# --- Configurations d'outils (Streamlit, IDEs) ---
+.streamlit/config.toml
+.vscode/
+.idea/
+
+# --- Système ---
+.DS_Store
+Thumbs.db
